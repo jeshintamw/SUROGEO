@@ -97,4 +97,4 @@ Setiap tab menampilkan query SQL yang dijalankan di PostGIS.
 
 - Sekolah, fasilitas kesehatan, dan halte: © OpenStreetMap contributors, lisensi ODbL 1.0
 - Batas kelurahan: Badan Informasi Geospasial (2023)
-- Rute bus: repositori Hazidien/Transum-Surabaya, digunakan dengan izin pemilik
+- Rute bus: repositori Hazidien/Transum-Surabaya
